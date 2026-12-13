@@ -1,0 +1,19 @@
+tv6-weread
+Copyright © 2026 Chen Biwei and contributors.
+
+This program is a standalone WeRead (微信读书) client for the 视界 Alpine
+(Tolino Vision 6) system. It was written in Rust by referring to the
+protocol, login, shelf, chapter-fetch, progress, and content-decoding
+behavior of:
+
+  finlater/weread.koplugin
+  https://github.com/finlater/weread.koplugin
+  version 1.7.1 (commit 22e2eee2dc1e8d78e71576cc72f5df41697a930f)
+
+That project is licensed under GNU Affero General Public License v3.0
+only (AGPL-3.0-only). This program is also licensed under AGPL-3.0-only.
+It is not a verbatim copy of the Lua plugin sources and is not a
+KOReader plugin.
+
+The original WeRead service, trademarks, and content remain the property
+of their owners. This client is for personal study and research use.

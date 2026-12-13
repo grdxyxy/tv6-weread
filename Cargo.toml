@@ -1,0 +1,26 @@
+[package]
+name = "tv6-weread"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Standalone WeRead (微信读书) client for 视界 Alpine, reimplemented in Rust after finlater/weread.koplugin"
+
+[[bin]]
+name = "tv6-weread"
+path = "src/main.rs"
+
+[dependencies]
+tv6-ui = { workspace = true }
+tv6-hal = { workspace = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2.12", default-features = false, features = ["tls", "json"] }
+md-5 = "0.10"
+sha2 = "0.10"
+base64 = "0.22"
+qrcode = { version = "0.14", default-features = false }
+getrandom = "0.2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+
+[dev-dependencies]

@@ -1,0 +1,14 @@
+/target
+**/*.rs.bk
+*.rlib
+out/
+*.ppm
+.DS_Store
+
+# Local font copies (deploy from system / Plato)
+fonts/
+out/*-check.png
+
+# WeRead local session/cache (never commit cookies or API keys)
+**/.tv6-weread/
+**/weread-data/
